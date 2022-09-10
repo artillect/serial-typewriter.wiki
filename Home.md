@@ -1,1 +1,5 @@
 Welcome to the serial-typewriter wiki!
+
+Back in high school, one of my friends was working on making a computer using a Z80 for a school project. He had it set up on a few breadboards in a briefcase, and after we talked about it for a bit, we decided that we would try to put it in an old typewriter. We gutted an old electronic typewriter, but never got around to putting the computer in it. For the past 6 years, I've had that typewriter's shell sitting in my room.
+
+A couple years ago, I saw CuriousMarc's video about his teletype turned into a Linux terminal through the use of a serial to Baudot convertor, and since then I had the idea of doing that to an electronic typewriter rolling around in my head. I never had the time to do it, but after graduating from college, I finally had enough spare time, and knowledge, to turn a typewriter into a computer.
