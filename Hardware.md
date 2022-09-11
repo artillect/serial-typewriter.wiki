@@ -7,13 +7,14 @@ TODO: Add summary of hardware and functionality
 # Bill of Materials (WIP)
 | Part name                      | Qty. |
 | ------------------------------ | ---: |
-| Brother AX-25 Typewriter[^1]   |    1 |
+| Brother AX-25 Typewriter*      |    1 |
 | Arduino Nano                   |    1 |
 | Raspberry Pi Zero W            |    1 |
 | 0.1uF Ceramic Capacitor        |    4 |
 | 330 Ohm Resistor               |    5 |
 | Keyboard Switches (Alps or MX) |   70 |
-| Keycaps[^2]                    |   70 |
+| Keycaps**                      |   70 |
 
-[^1]: This code should work with most AX-series typewriters, and can theoretically be modified to work with any typewriter with a similar design.
-[^2]: 104-key set recommended for compatibility.
+*: This code should work with most AX-series typewriters, and can theoretically be modified to work with any typewriter with a similar design.
+
+**: 104-key set recommended for compatibility.
